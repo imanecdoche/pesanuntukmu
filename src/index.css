@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Poppins', 'Nunito', sans-serif;
+    background-color: #FFF0F3;
+    color: #2B2B2B;
+    min-height: 100vh;
+  }
+}
+
+/* Background heart pattern */
+.bg-heart-pattern {
+  background-color: #FFF0F3;
+  background-image: radial-gradient(#e63556 0.75px, transparent 0.75px), radial-gradient(#e63556 0.75px, #FFF0F3 0.75px);
+  background-size: 30px 30px;
+  background-position: 0 0, 15px 15px;
+  opacity: 0.95;
+}
+
+/* Card Container shadow & border styling */
+.card-container {
+  width: 100%;
+  max-width: 440px;
+  background-color: #ffffff;
+  border-radius: 24px;
+  padding: 36px 28px;
+  box-shadow: 0 16px 40px rgba(217, 4, 41, 0.12), 0 4px 12px rgba(0, 0, 0, 0.04);
+  border: 1px solid rgba(230, 53, 86, 0.15);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  backdrop-filter: blur(8px);
+}
+
+/* Glassmorphism accent badge */
+.cupid-badge {
+  background: linear-gradient(135deg, rgba(230, 53, 86, 0.1), rgba(217, 4, 41, 0.05));
+  border: 1px solid rgba(230, 53, 86, 0.2);
+  backdrop-filter: blur(4px);
+}
+
+/* Custom scrollbar for message card */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #FFF0F3;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: #E63556;
+  border-radius: 10px;
+}
+
+/* Heartbeat animation */
+@keyframes heartbeat {
+  0% { transform: scale(1); }
+  14% { transform: scale(1.18); }
+  28% { transform: scale(1); }
+  42% { transform: scale(1.18); }
+  70% { transform: scale(1); }
+}
+
+.animate-heartbeat {
+  animation: heartbeat 1.8s infinite ease-in-out;
+}
